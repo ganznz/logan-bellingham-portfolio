@@ -1,0 +1,81 @@
+/* Merriweather and Lato fonts */
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  /* font families */
+  --font-header: "Merriweather";
+  --font-default: "Lato", ui-sans-serif, system-ui, sans-serif;
+
+  /* text colours */
+  --color-primary: #353535;
+  --color-secondary: #5e5e5e;
+
+  --gradient-primary: linear-gradient(to bottom right, #ff941a, #e43f81);
+  --gradient-muted: linear-gradient(to bottom right, #ffc583, #ff83b5);
+}
+
+@layer base {
+  :root {
+    font-size: 100%;
+    font-weight: 400;
+    color: var(--color-primary);
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    font-family: var(--font-default);
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-header);
+    font-weight: 700;
+  }
+
+  @media (min-width: 1024px) {
+    html,
+    body {
+      font-size: 1.3rem;
+    }
+    h1 {
+      font-size: 7.5rem;
+    }
+    h2 {
+      font-size: 3.125rem;
+    }
+  }
+}
+
+@layer components {
+  .primary-gradient {
+    background-image: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .muted-gradient {
+    background-image: var(--gradient-muted);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
