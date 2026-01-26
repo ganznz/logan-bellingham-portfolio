@@ -8,7 +8,7 @@ const Navbar = () => {
   const [sidebarActive, setSidebarActive] = useState(false)
   const [activeTab, setActiveTab] = useState("Home")
 
-  const { slideDownFade } = useElementAnimations()
+  const { slideDownFadeInSm } = useElementAnimations()
 
   const links: Record<string, { href: string }> = {
     Home: {
@@ -29,7 +29,7 @@ const Navbar = () => {
     <>
       {/* mobile nav */}
       <nav
-        className={`lg:hidden fixed z-999 w-full h-14 flex justify-center items-center bg-white ${slideDownFade}`}
+        className={`lg:hidden fixed z-999 w-full h-14 flex justify-center items-center bg-white ${slideDownFadeInSm}`}
       >
         <p className="text-[1.2em]">
           LoganBelly.com
@@ -80,7 +80,7 @@ const Navbar = () => {
 
       {/* widescreen nav */}
       <nav
-        className={`hidden fixed z-999 w-full h-14 px-32 lg:flex justify-between items-center transition-all duration-500 ${slideDownFade}`}
+        className={`hidden fixed z-999 w-full h-14 px-32 lg:flex justify-between items-center transition-all duration-500 ${slideDownFadeInSm}`}
       >
         <p className="text-[1.4rem]">
           LoganBelly.com
