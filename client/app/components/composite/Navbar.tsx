@@ -33,7 +33,7 @@ const Navbar = () => {
       >
         <p className="text-[1.2em]">
           LoganBelly.com
-          <span className="primary-gradient">{links[activeTab].href}</span>
+          <span className="primary-gradient-text">{links[activeTab].href}</span>
         </p>
         <button
           className="absolute right-3 flex items-center justify-center"
@@ -62,7 +62,7 @@ const Navbar = () => {
                 key={name}
                 to={href}
                 className={({ isActive, isPending }) =>
-                  `flex items-center justify-center py-3 ${isActive ? "muted-gradient text-white font-bold" : "hover:bg-gray-100"} ${isActive && sidebarActive ? "-mx-2 rounded-l-lg" : "mx-0 rounded-l-none"} transition-all duration-200  `
+                  `flex items-center justify-center py-3 ${isActive ? "muted-gradient-bg text-white font-bold" : "hover:bg-gray-100"} ${isActive && sidebarActive ? "-mx-2 rounded-l-lg" : "mx-0 rounded-l-none"} transition-all duration-200  `
                 }
                 onClick={(_e) => setActiveTab(name)}
               >
@@ -84,7 +84,7 @@ const Navbar = () => {
       >
         <p className="text-[1.4rem]">
           LoganBelly.com
-          <span className="primary-gradient">{links[activeTab].href}</span>
+          <span className="primary-gradient-text">{links[activeTab].href}</span>
         </p>
         <ul className="flex gap-10 h-full">
           {Object.entries(links).map(([name, { href }]) => {
@@ -93,7 +93,7 @@ const Navbar = () => {
                 key={name}
                 to={href}
                 className={({ isActive, isPending }) =>
-                  `text-[1.1rem] flex items-center px-3 -mx-3 rounded-b-lg ${isActive ? "muted-gradient text-white font-bold" : "hover:bg-gray-100"} transition-all duration-200`
+                  `text-[1.1rem] flex items-center px-3 -mx-3 rounded-b-lg ${isActive ? "muted-gradient-bg text-white font-bold" : "hover:bg-gray-100"} transition-all duration-200`
                 }
                 onClick={(_e) => setActiveTab(name)}
               >

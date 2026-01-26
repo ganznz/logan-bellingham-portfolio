@@ -65,14 +65,28 @@
 }
 
 @layer components {
-  .primary-gradient {
+  .primary-gradient-text {
     background-image: var(--gradient-primary);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
-  .muted-gradient {
+  .primary-gradient-bg {
+    background-image: var(--gradient-primary);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .muted-gradient-text {
+    background-image: var(--gradient-muted);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .muted-gradient-bg {
     background-image: var(--gradient-muted);
     background-size: cover;
     background-repeat: no-repeat;
