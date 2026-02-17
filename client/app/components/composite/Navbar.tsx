@@ -74,7 +74,7 @@ const Navbar = () => {
       </div>
       {/* mobile sidebar backdrop */}
       <div
-        className={`lg:hidden absolute z-997 w-screen h-screen bg-[#d2d2d2]/80 backdrop-blur-[2px] ${sidebarActive ? "opacity-100" : "opacity-0 pointer-events-none"} transition-opacity duration-300`}
+        className={`lg:hidden fixed z-997 w-screen h-screen bg-[#d2d2d2]/80 backdrop-blur-[2px] ${sidebarActive ? "opacity-100" : "opacity-0 pointer-events-none"} transition-opacity duration-300`}
         onClick={() => setSidebarActive(false)}
       />
 
