@@ -36,7 +36,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         <Navbar />
-        <div className="lg:px-30 lg:pt-30 px-10 pt-20">{children}</div>
+        <div className="lg:px-40 lg:pt-30 px-10 pt-30">{children}</div>
         <ScrollRestoration />
         <Scripts />
       </body>
